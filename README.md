@@ -37,7 +37,7 @@ The details of the TrustworthyCPI Model are described in our paper.
 - setuptools==65.4.0
 
 ## Data Preparation
-Due to the large size of the pre-processed dataset (~420MB), we have stored it [here](https://drive.google.com/file/d/1NeR7E_c_Lb8jpFGwqPfoKAoB9nmWZitd/view?usp=drive_link). Please download this zip file and extract it to the main directory as the `/data` folder.
+Due to the large size of the pre-processed dataset (~420MB), we have stored it [here](https://drive.google.com/file/d/1lE0fE0RTqP3ThxVorPhA9FMP9ZR6WiOC/view?usp=drive_link). Please download this zip file and extract it to the main directory as the `/data` folder.
 - The explanation for the file directory:
   - The Human and Celegans datasets are respectively saved in the `/CelegansByStr` and `/Human` directories. 
   - `data.txt` contains the SMILES sequences and their labels from the original dataset.
